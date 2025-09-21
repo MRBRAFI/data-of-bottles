@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "HydroMax Pro",
+    "brand": "HydroMax",
+    "capacity": 1000,
+    "material": "Stainless Steel",
+    "price": 25.99,
+    "color": "Black",
+    "isInsulated": true
+  },
+  {
+    "id": 2,
+    "name": "EcoSip Classic",
+    "brand": "EcoSip",
+    "capacity": 750,
+    "material": "Glass",
+    "price": 18.50,
+    "color": "Transparent",
+    "isInsulated": false
+  },
+  {
+    "id": 3,
+    "name": "PureFlow Lite",
+    "brand": "PureFlow",
+    "capacity": 500,
+    "material": "Plastic (BPA-Free)",
+    "price": 9.99,
+    "color": "Blue",
+    "isInsulated": false
+  },
+  {
+    "id": 4,
+    "name": "ThermaGuard Elite",
+    "brand": "ThermaGuard",
+    "capacity": 1200,
+    "material": "Stainless Steel",
+    "price": 32.00,
+    "color": "Silver",
+    "isInsulated": true
+  },
+  {
+    "id": 5,
+    "name": "SportyHydrate",
+    "brand": "ActiveLife",
+    "capacity": 600,
+    "material": "Plastic (BPA-Free)",
+    "price": 12.75,
+    "color": "Red",
+    "isInsulated": false
+  }
+]
